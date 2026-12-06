@@ -21,3 +21,7 @@ Static PWA, no dependencies or credentials. Open the GitHub Pages URL online onc
 
 ## Tests
 JS syntax checked with Node. Browser automation script included in project notes only if runtime is available. Full device installation and offline behavior must be validated on target devices.
+
+## v1.1
+Online map using Leaflet 1.9.4 and OpenStreetMap tiles, with attribution and no bulk downloads. Offline schematic is always available; online map is optional and uses CDN. Verified lodging suggestions are independent from personal data: save individually as a candidate, then enter actual quote before choosing. Dates for Fringe 2027 confirmed 6–30 August (https://www.edfringe.com/plan-your-fringe/plan-your-visit/choosing-shows-and-planning-tips/). 
+Tests completed on live project URL: desktop homepage, budget edit and reload, itinerary edit and reload, lodging candidate selection, expense recording. Unit tests: thirteen renderers, baseline totals, hotel/residual, deposit exclusion, flight totals, expense storage. Browser extension logs unrelated to the app. Physical smartphone/PWA installation/offline disconnect not tested yet.
