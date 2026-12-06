@@ -29,3 +29,8 @@ Tests completed on live project URL: desktop homepage, budget edit and reload, i
 ## v1.2 — test and cache revision
 Versioned script/style URLs avoid stale static files; service worker requests updates without HTTP-cache reuse. User state remains schema 1 under celtic-roadtrip-v1. Activities' aggregate planned costs inform the attractions estimate; actual activity costs contribute to actual spending (do not double enter those expenses). 
 Run `node tests/calculations.cjs` from repository root. Live public UI checks: all 13 sections rendered, desktop width 1363 without document horizontal overflow, budget edited and persisted across reload, itinerary edit persisted, hotel selection, expenses, JSON/CSV downloads, JSON import with confirmation. Physical installation and network-disconnect testing remain pending.
+
+## v1.3 — confirmed 2027 events
+- Glasgow Worlds 13–14 Aug: https://www.glasgowlife.org.uk/arts-music-and-culture/world-pipe-band-championships/tickets — Saturday advance general admission £28/person, £1.50 online order, £141.50 for five at adult rates; student concessions possible with proof. Price observed 2026-12-06, no five-seat availability verified. Grade 1 initial allocation sold out; later allocation planned.
+- Edinburgh International Festival: https://www.eif.co.uk/ — 6 Aug–4 Sep 2027.
+- ETA: https://www.gov.uk/eta/apply — £20 each on 2026-12-06; £100 for five, recheck before departure.

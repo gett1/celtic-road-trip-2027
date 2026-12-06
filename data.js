@@ -54,13 +54,13 @@ const dayRows=[
 ['Dingle Peninsula','Dingle',125,3,[7,8,9],'Soste lungo Slea Head'],
 ['Cliffs of Moher → Galway','Galway',250,4.5,[10,11,12],'Partenza presto; eventuale traghetto Shannon da verificare'],
 ['Connemara → aeroporto','Swords',350,5.5,[13,15],'Sky Road solo se partenza molto presto; alternativa: Oughterard e rientro diretto'],
-['Trasferimento → Glasgow','Glasgow',0,0,[16],'Nessuna auto oggi; orario dipende dal collegamento'],
+['Trasferimento → Glasgow','Glasgow',0,0,[16],'Nessuna auto oggi; volo mattutino consigliato per la finale dei Worlds a Glasgow Green'],
 ['Loch Lomond → Glencoe','Fort William',175,3.5,[17,19,18,20],'Trekking breve; margine meteo'],
 ['Glenfinnan → Skye','Portree',200,4,[21,22,23],'Via ponte; traghetto Mallaig opzionale da prenotare'],
 ['Skye nord','Portree',90,2,[24,25,26],'Un solo trekking lungo se maltempo'],
 ['Skye ovest → Loch Ness','Fort Augustus',245,5,[27,30,31],'Partire presto; Fairy Pools alternativa, non aggiunta'],
 ['Loch Ness → Edimburgo','Edimburgo',260,4,[31,32],'Via A9, pausa e rilascio auto; evitare Inverness se non necessario'],
-['Edimburgo','Edimburgo',0,0,[33,34,35],'Fringe/Tattoo da confermare'],
+['Edimburgo','Edimburgo',0,0,[33,34,35],'Fringe 6–30 agosto e Tattoo 6–28 agosto confermati; biglietti da verificare'],
 ['Edimburgo → Napoli','',0,0,[36],'Visite solo se orario volo permette']
 ];
 const dayDate=i=>'2027-08-'+String(i+7).padStart(2,'0');
