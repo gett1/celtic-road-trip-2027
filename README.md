@@ -1,2 +1,23 @@
-# Celtic Road Trip 2027
-Offline-first travel planner. Personal data remains in browser storage.
+# THE GREAT FAMILY ROAD TRIP
+Plan it. Live it. Remember it. — v1.0.0
+
+Static PWA, no dependencies or credentials. Open the GitHub Pages URL online once; subsequent visits can use the service worker cache. Android: install from browser menu; iOS: Safari share / add to home screen. Personal data is stored per origin/device in localStorage. Export JSON before clearing storage; share manually with family. No automatic sync or server data. Photos are local data URLs, limited to 1.5 MB each and overall browser quota. The exported JSON can include sensitive notes; never commit it.
+
+## Maintenance
+- index.html/style.css: layout; app.js: UI and calculations; data.js: seed, itinerary, catalog, official links.
+- Update data.js for future seed versions; existing state remains untouched. Schema 1; incompatible imports rejected. To apply new original itinerary, export backup first and confirm reset of itinerary only.
+- Update cache version in sw.js whenever code changes. Relative URLs support repository subpaths.
+- Pages: Settings → Pages → Deploy from branch → main / root.
+- Estimates are editable, not quotes. Selected items replace estimated shares; selected hotel values replace the exact group target. Manual values should not duplicate selected commitments/expenses. Currency default is EUR; GBP rate is hypothetical until user enters a verified one.
+- Maps are schematic coordinates/straight lines, not road navigation or tile map. External navigation requires connectivity or separately downloaded maps.
+
+## Research record — 2026-12-06
+- UK entry: https://www.gov.uk/eta and https://www.gov.uk/guidance/visiting-the-uk-as-an-eu-eea-or-swiss-citizen . Italian visitors ordinarily need passport and ETA even via Ireland/Belfast. Recheck in 2027.
+- Ireland: https://www.ireland.com/en-gb/help-and-advice/practical-information/ireland-faqs/
+- Tattoo: https://www.edintattoo.co.uk/tickets/tattoo-2027 — confirmed event 6–28 August 2027; tickets advertised on sale. No family-specific availability or price checked.
+- Ferry route: https://www.stenaline.co.uk/rail-and-sail/to-britain — Belfast–Cairnryan onward rail/coach exists; specific 2027 schedule/price not verified.
+- Day 13: optional Sky Road removed from default because Galway–Connemara–Dublin is lengthy. Day 18 overnight Fort Augustus reduces day 19 driving. All distances and timings approximate, not measured routing.
+- Verify live airfare, rental insurance/one-way, accommodation for 5, festival tickets, football schedules, hiking access and ferry schedules. No bookings made.
+
+## Tests
+JS syntax checked with Node. Browser automation script included in project notes only if runtime is available. Full device installation and offline behavior must be validated on target devices.
