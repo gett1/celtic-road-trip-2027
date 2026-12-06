@@ -34,3 +34,7 @@ Run `node tests/calculations.cjs` from repository root. Live public UI checks: a
 - Glasgow Worlds 13–14 Aug: https://www.glasgowlife.org.uk/arts-music-and-culture/world-pipe-band-championships/tickets — Saturday advance general admission £28/person, £1.50 online order, £141.50 for five at adult rates; student concessions possible with proof. Price observed 2026-12-06, no five-seat availability verified. Grade 1 initial allocation sold out; later allocation planned.
 - Edinburgh International Festival: https://www.eif.co.uk/ — 6 Aug–4 Sep 2027.
 - ETA: https://www.gov.uk/eta/apply — £20 each on 2026-12-06; £100 for five, recheck before departure.
+
+## v1.4 — map visual fix
+Scoped atlas SVG styling to direct children so Leaflet SVG markers and attribution retain their intended sizes. Live v1.2 verification: eleven lodging candidates displayed, Leaflet loaded 15 visible tiles and 38 interactive vector paths. Site loaded after version upgrade with pre-existing local state.
+Offline worker regression uses simulated network failure: `node tests/offline.cjs` from repo root. This is a logic test, not a physical airplane-mode test.
